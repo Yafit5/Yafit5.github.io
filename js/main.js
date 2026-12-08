@@ -206,7 +206,21 @@ function startHero(site) {
 
 // ---------- site content ----------
 
+/** Logo and company name above the title, from "brand" in site.json. */
+function renderBrand({ logo, name } = {}) {
+  const slot = $('#brand');
+  slot.replaceChildren(...[
+    logo && el('img', { src: logo, alt: name || 'לוגו' }),
+    name && el('p', {}, name),
+  ].filter(Boolean));
+  // while empty, the space is kept; the local preview also marks it
+  if (!logo && !name && location.hostname === 'localhost') {
+    slot.append(el('span', { class: 'brand-todo' }, 'TODO: לוגו ושם החברה'));
+  }
+}
+
 function renderSite(site) {
+  renderBrand(site.brand);
   $('#about-text').replaceChildren(...site.about.map((paragraph) => el('p', {}, paragraph)));
   if (site.portrait) {
     $('#about-visual').removeAttribute('aria-hidden');
