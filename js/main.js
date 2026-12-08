@@ -253,6 +253,7 @@ function renderSite(site) {
 
   const whatsapp = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(site.whatsappMessage)}`;
   document.querySelectorAll('.js-whatsapp').forEach((link) => { link.href = whatsapp; });
+  if (site.email) document.querySelectorAll('.js-email').forEach((link) => { link.href = `mailto:${site.email}`; });
 
   startHero(site);
   setupShowreel(site);
