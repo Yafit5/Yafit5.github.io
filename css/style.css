@@ -193,6 +193,9 @@ body:has(.lightbox[open]) { overflow: hidden; }
   .clients li { width: 120px; padding-inline: 12px; }
   .hero-shade { background: linear-gradient(to top, var(--bg) 0%, transparent 35%), rgba(14, 14, 16, .72); }
   .arc-hero { width: 90vw; top: 4%; opacity: .5; }
+  /* the three tags stay on one line, shrinking with the screen */
+  .pills { flex-wrap: nowrap; gap: 6px; }
+  .pills li { white-space: nowrap; font-size: clamp(.68rem, 3.5vw, .98rem); padding-inline: clamp(7px, 2.4vw, 18px); }
 }
 
 @media (prefers-reduced-motion: reduce) {
