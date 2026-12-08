@@ -11,8 +11,8 @@
   "showreel": "",
   "showreelSoon": "יעלה בקרוב",
   "brand": {
-    "logo": "",
-    "name": ""
+    "logo": "assets/brand/aiy-studio.png",
+    "name": "AIY Studio"
   },
   "social": {},
   "tools": [

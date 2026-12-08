@@ -74,10 +74,12 @@ function projectBlock(project) {
   return article;
 }
 
+const byOrder = (a, b) => (a.order ?? a.number) - (b.order ?? b.number);
+
 function renderProjects() {
   const list = $('#project-list');
   destroy(list);
-  const all = projects.filter((p) => p.category === activeTab).sort((a, b) => a.number - b.number);
+  const all = projects.filter((p) => p.category === activeTab).sort(byOrder);
   const featured = all.filter((p) => p.featured);
   const rest = all.filter((p) => !p.featured);
 
@@ -123,7 +125,7 @@ function setupTabs() {
     expanded = !expanded;
     if (expanded) {
       const rest = projects.filter((p) => p.category === activeTab && !p.featured)
-        .sort((a, b) => a.number - b.number);
+        .sort(byOrder);
       list.append(...rest.map(projectBlock));
     } else {
       const keep = projects.filter((p) => p.category === activeTab && p.featured).length;
@@ -209,14 +211,9 @@ function startHero(site) {
 /** Logo and company name above the title, from "brand" in site.json. */
 function renderBrand({ logo, name } = {}) {
   const slot = $('#brand');
-  slot.replaceChildren(...[
-    logo && el('img', { src: logo, alt: name || 'לוגו' }),
-    name && el('p', {}, name),
-  ].filter(Boolean));
-  // while empty, the space is kept; the local preview also marks it
-  if (!logo && !name && location.hostname === 'localhost') {
-    slot.append(el('span', { class: 'brand-todo' }, 'TODO: לוגו ושם החברה'));
-  }
+  // the name is written out only when there is no logo image
+  if (logo) slot.replaceChildren(el('img', { src: logo, alt: name || 'לוגו' }));
+  else if (name) slot.replaceChildren(el('p', {}, name));
 }
 
 function renderSite(site) {
