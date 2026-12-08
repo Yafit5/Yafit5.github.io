@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>יפית | עריכת וידאו ויצירה ב-AI</title>
+  <meta name="description" content="תיק העבודות של יפית: עריכת וידאו, יצירת תוכן ב-AI וסטוריטלינג ויזואלי.">
+  <meta name="theme-color" content="#0E0E10">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600&family=Heebo:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a class="top-contact js-whatsapp" href="https://wa.me/972506830523" target="_blank" rel="noopener">צרו קשר</a>
+
+  <main>
+    <section class="hero" id="home">
+      <video class="hero-video active" muted playsinline aria-hidden="true"></video>
+      <video class="hero-video" muted playsinline aria-hidden="true"></video>
+      <div class="hero-shade"></div>
+      <svg class="arc arc-hero" viewBox="0 0 600 400" aria-hidden="true">
+        <path d="M-20 330 C 60 90, 330 -10, 590 80" />
+        <path d="M-20 372 C 90 150, 340 60, 590 120" />
+      </svg>
+      <div class="hero-content">
+        <h1>עריכת וידאו ויצירה ב-AI<br><span>לסיפורים ויזואליים.</span></h1>
+        <ul class="pills">
+          <li>עריכת וידאו</li>
+          <li>יצירת תוכן ב-AI</li>
+          <li>סטוריטלינג ויזואלי</li>
+        </ul>
+        <button class="showreel-btn" id="showreel-btn" type="button">
+          <span class="play-circle" aria-hidden="true"></span>
+          <span>צפו בשואוריל שלי</span>
+        </button>
+      </div>
+      <a class="scroll-hint" href="#about" aria-label="גלילה להמשך"></a>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="wrap about-grid reveal">
+        <h2>קצת עליי</h2>
+        <div class="about-text" id="about-text"></div>
+        <div class="about-visual" id="about-visual" aria-hidden="true">
+          <svg class="arc" viewBox="0 0 300 300">
+            <path d="M20 250 C 40 90, 160 20, 290 50" />
+            <path d="M40 290 C 80 140, 180 80, 295 100" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tools">
+      <div class="wrap reveal">
+        <h2 class="ruled">תחומי התמחות וכלים</h2>
+        <ul class="tools" id="tool-list" dir="ltr"></ul>
+      </div>
+    </section>
+
+    <section class="section" id="works">
+      <div class="wrap">
+        <div class="works-head">
+          <h2 class="ruled">עבודות נבחרות</h2>
+          <div class="tabs" role="tablist" aria-label="סוג העבודות">
+            <button type="button" role="tab" id="tab-ai" data-tab="ai" aria-controls="project-list">וידאו ב-AI</button>
+            <button type="button" role="tab" id="tab-video" data-tab="video" aria-controls="project-list">עריכת וידאו</button>
+          </div>
+        </div>
+        <div id="project-list" role="tabpanel"></div>
+        <div class="more">
+          <button class="btn" id="more-btn" type="button" aria-expanded="false" hidden>לעוד עבודות</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="clients">
+      <div class="wrap reveal">
+        <h2 class="ruled centered">חברות ומעסיקים מובילים שעבדתי איתם</h2>
+        <div class="marquee" dir="ltr">
+          <ul class="clients" id="client-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <svg class="horizon" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true">
+        <path class="hill back" d="M0 170 C 200 60, 360 90, 560 160 S 930 210, 1120 110 S 1340 60, 1440 100 V260 H0Z" />
+        <path class="hill front" d="M0 220 C 180 160, 380 150, 640 215 S 1060 170, 1260 190 S 1400 210, 1440 190 V260 H0Z" />
+      </svg>
+      <div class="contact-content reveal">
+        <h2>בואו ניצור משהו יחד.</h2>
+        <a class="btn btn-contact js-whatsapp" href="https://wa.me/972506830523" target="_blank" rel="noopener">לשליחת הודעה לחץ כאן <span aria-hidden="true">←</span></a>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="lightbox" id="lightbox" aria-label="שואוריל">
+    <button class="lightbox-close" type="button" aria-label="סגירה">×</button>
+    <div class="lightbox-stage" id="lightbox-stage"></div>
+  </dialog>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

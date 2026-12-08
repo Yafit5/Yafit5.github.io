@@ -1,0 +1,1180 @@
+{
+  "projects": [
+    {
+      "id": "ai-1",
+      "category": "ai",
+      "number": 1,
+      "featured": true,
+      "hidden": false,
+      "title": "כשדמיון פוגש מציאות - יניב קטן in מייקל ג׳ורדן out",
+      "tags": [],
+      "description": "טריילר ai שיצרתי על בסיס הסרט ספייס ג׳אם המשלב בין עולם הלוניטונס למציאות, עם טוויסט מעולם הכדורגל.",
+      "video": "/portfolio-media-1/ai/1/index.m3u8",
+      "cover": "public/assets/ai/1/cover.webp",
+      "duration": "1:04",
+      "seconds": 64.92,
+      "frames": [
+        {
+          "time": 19,
+          "image": "public/assets/ai/1/frame-1.webp"
+        },
+        {
+          "time": 25,
+          "image": "public/assets/ai/1/frame-2.webp"
+        },
+        {
+          "time": 52,
+          "image": "public/assets/ai/1/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "ai-2",
+      "category": "ai",
+      "number": 2,
+      "featured": true,
+      "hidden": false,
+      "title": "פסטלי יוצא למבצע משלוחים",
+      "tags": [],
+      "description": "סרטון ai קצבי ומשעשע שמציג את שירות המשלוחים החדש של בית העסק pastelli",
+      "video": "/portfolio-media-1/ai/2.mp4",
+      "cover": "public/assets/ai/2/cover.webp",
+      "duration": "0:34",
+      "seconds": 34.73,
+      "frames": [
+        {
+          "time": 8,
+          "image": "public/assets/ai/2/frame-1.webp"
+        },
+        {
+          "time": 14,
+          "image": "public/assets/ai/2/frame-2.webp"
+        },
+        {
+          "time": 24,
+          "image": "public/assets/ai/2/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "ai-3",
+      "category": "ai",
+      "number": 3,
+      "featured": true,
+      "hidden": false,
+      "title": "כדורגל. פסטה. קריאייטיב.",
+      "tags": [],
+      "description": "סרטון אנימציה AI שיצרתי עבור בית העסק pastelli המציג את צורות הפסטה כשחקני כדורגל כחלק מקמפיין של העסק בתקופת המונדיאל",
+      "video": "/portfolio-media-1/ai/3.mp4",
+      "cover": "public/assets/ai/3/cover.webp",
+      "duration": "0:34",
+      "seconds": 34.84,
+      "frames": [
+        {
+          "time": 9,
+          "image": "public/assets/ai/3/frame-1.webp"
+        },
+        {
+          "time": 18,
+          "image": "public/assets/ai/3/frame-2.webp"
+        },
+        {
+          "time": 31,
+          "image": "public/assets/ai/3/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "ai-4",
+      "category": "ai",
+      "number": 4,
+      "featured": true,
+      "hidden": false,
+      "title": "סרטון בר המצווה של אילי.",
+      "tags": [],
+      "description": "שהילד נושם וחי כדורגל ברור שסרטון בר המצווה שלו יראה כך:",
+      "video": "/portfolio-media-1/ai/4/index.m3u8",
+      "cover": "public/assets/ai/4/cover.webp",
+      "duration": "9:20",
+      "seconds": 560.15,
+      "frames": [
+        {
+          "time": 36,
+          "image": "public/assets/ai/4/frame-1.webp"
+        },
+        {
+          "time": 48,
+          "image": "public/assets/ai/4/frame-2.webp"
+        },
+        {
+          "time": 297,
+          "image": "public/assets/ai/4/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "ai-5",
+      "category": "ai",
+      "number": 5,
+      "featured": true,
+      "hidden": false,
+      "title": "סרטון קידום לפודקאסט האנליסטים",
+      "tags": [],
+      "description": "סרטון AI קצר וקסום על ילד שפוגש את ג׳יני ומבקש רק דבר אחד",
+      "video": "/portfolio-media-2/ai/5/index.m3u8",
+      "cover": "public/assets/ai/5/cover.webp",
+      "duration": "2:17",
+      "seconds": 137.34,
+      "frames": [
+        {
+          "time": 38,
+          "image": "public/assets/ai/5/frame-1.webp"
+        },
+        {
+          "time": 74,
+          "image": "public/assets/ai/5/frame-2.webp"
+        },
+        {
+          "time": 120,
+          "image": "public/assets/ai/5/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "ai-6",
+      "category": "ai",
+      "number": 6,
+      "featured": false,
+      "hidden": false,
+      "title": "BuilderMate | מכאוס לשליטה",
+      "tags": [],
+      "description": "סרטון פרומו לאפליקציה שהופכת את ניהול עסקי הבנייה לפשוט יותר. הסרטון ממחיש איך אינספור משימות, התראות וכלים מתכנסים לפתרון חכם אחד.",
+      "video": "/portfolio-media-2/ai/6/index.m3u8",
+      "cover": "public/assets/ai/6/cover.webp",
+      "duration": "0:50",
+      "seconds": 50.99,
+      "frames": [
+        {
+          "time": 4,
+          "image": "public/assets/ai/6/frame-1.webp"
+        },
+        {
+          "time": 18,
+          "image": "public/assets/ai/6/frame-2.webp"
+        },
+        {
+          "time": 40,
+          "image": "public/assets/ai/6/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "ai-7",
+      "category": "ai",
+      "number": 7,
+      "featured": false,
+      "hidden": false,
+      "title": "פרויקט נדל״ן WESTHOD",
+      "tags": [],
+      "description": "סרטון שיצרתי בAI שהופק מ 4 תמונות הדמייה בלבד והפך לפרויקט נדל\"ן חי ומוחשי.",
+      "video": "/portfolio-media-2/ai/7/index.m3u8",
+      "cover": "public/assets/ai/7/cover.webp",
+      "duration": "1:00",
+      "seconds": 60.78,
+      "frames": [
+        {
+          "time": 16,
+          "image": "public/assets/ai/7/frame-1.webp"
+        },
+        {
+          "time": 42.3,
+          "image": "public/assets/ai/7/frame-2.webp"
+        },
+        {
+          "time": 39,
+          "image": "public/assets/ai/7/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "ai-8",
+      "category": "ai",
+      "number": 8,
+      "featured": false,
+      "hidden": false,
+      "title": "הגג שלך מחפש שידוך",
+      "tags": [],
+      "description": "סרטון קליל לבית העסק \"אקלקטיקה\" - לקחתי שירות טכני והפכתי אותו לסיפור אנימציה מצחיק ומתוק.",
+      "video": "/portfolio-media-1/ai/8.mp4",
+      "cover": "public/assets/ai/8/cover.webp",
+      "duration": "0:35",
+      "seconds": 35.54,
+      "frames": [
+        {
+          "time": 12,
+          "image": "public/assets/ai/8/frame-1.webp"
+        },
+        {
+          "time": 16,
+          "image": "public/assets/ai/8/frame-2.webp"
+        },
+        {
+          "time": 22,
+          "image": "public/assets/ai/8/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "ai-9",
+      "category": "ai",
+      "number": 9,
+      "featured": false,
+      "hidden": false,
+      "title": "סרטון פרידה - עבולדאי סק נפרד ממכבי חיפה.",
+      "tags": [],
+      "description": "סרטון אנימציה קצר במסר שרק אוהדי מכבי חיפה יבינו.",
+      "video": "/portfolio-media-1/ai/9.mp4",
+      "cover": "public/assets/ai/9/cover.webp",
+      "duration": "0:44",
+      "seconds": 44.07,
+      "frames": [
+        {
+          "time": 3,
+          "image": "public/assets/ai/9/frame-1.webp"
+        },
+        {
+          "time": 16,
+          "image": "public/assets/ai/9/frame-2.webp"
+        },
+        {
+          "time": 25,
+          "image": "public/assets/ai/9/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "ai-10",
+      "category": "ai",
+      "number": 10,
+      "featured": false,
+      "hidden": false,
+      "title": "תקציר המשחק בין איראן למצרים מונדיאל 2026",
+      "tags": [],
+      "description": "סרטון AI סאטירי על משחק המונדיאל בין איראן למצרים, שבאופן אירוני הוכתר כ\"משחק הגאווה\" לכבוד חודש הגאווה – עם טוויסט קריאייטיבי שלוקח את הסיפור צעד אחד קדימה.",
+      "video": "/portfolio-media-2/ai/10.mp4",
+      "cover": "public/assets/ai/10/cover.webp",
+      "duration": "0:22",
+      "seconds": 22.27,
+      "frames": [
+        {
+          "time": 1,
+          "image": "public/assets/ai/10/frame-1.webp"
+        },
+        {
+          "time": 12,
+          "image": "public/assets/ai/10/frame-2.webp"
+        },
+        {
+          "time": 18,
+          "image": "public/assets/ai/10/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "video-1",
+      "category": "video",
+      "number": 1,
+      "featured": true,
+      "hidden": false,
+      "title": "חופשי בארצנו",
+      "tags": [],
+      "description": "",
+      "video": "/portfolio-media-2/video/1/index.m3u8",
+      "cover": "public/assets/video/1/cover.webp",
+      "duration": "2:52",
+      "seconds": 172.44,
+      "frames": [
+        {
+          "time": 41,
+          "image": "public/assets/video/1/frame-1.webp"
+        },
+        {
+          "time": 76,
+          "image": "public/assets/video/1/frame-2.webp"
+        },
+        {
+          "time": 158,
+          "image": "public/assets/video/1/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "video-2",
+      "category": "video",
+      "number": 2,
+      "featured": true,
+      "hidden": false,
+      "title": "טאיו מטבחים",
+      "tags": [],
+      "description": "",
+      "video": "/portfolio-media-2/video/2.mp4",
+      "cover": "public/assets/video/2/cover.webp",
+      "duration": "3:21",
+      "seconds": 201.32,
+      "frames": [
+        {
+          "time": 26,
+          "image": "public/assets/video/2/frame-1.webp"
+        },
+        {
+          "time": 72,
+          "image": "public/assets/video/2/frame-2.webp"
+        },
+        {
+          "time": 180,
+          "image": "public/assets/video/2/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "video-3",
+      "category": "video",
+      "number": 3,
+      "featured": true,
+      "hidden": false,
+      "title": "מאחורי הקלעים לצילומי השער פנאי פלוס - שרית פולק",
+      "tags": [],
+      "description": "",
+      "video": "/portfolio-media-2/video/3.mp4",
+      "cover": "public/assets/video/3/cover.webp",
+      "duration": "3:32",
+      "seconds": 212.76,
+      "frames": [
+        {
+          "time": 47,
+          "image": "public/assets/video/3/frame-1.webp"
+        },
+        {
+          "time": 112,
+          "image": "public/assets/video/3/frame-2.webp"
+        },
+        {
+          "time": 185,
+          "image": "public/assets/video/3/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "video-4",
+      "category": "video",
+      "number": 4,
+      "featured": true,
+      "hidden": false,
+      "title": "רשות הטבע והגנים - עמית בחובר על תופעת הנשרים בארץ וסכנת הכחדתם",
+      "tags": [],
+      "description": "",
+      "video": "/portfolio-media-3/video/4/index.m3u8",
+      "cover": "public/assets/video/4/cover.webp",
+      "duration": "7:44",
+      "seconds": 464.96,
+      "frames": [
+        {
+          "time": 138,
+          "image": "public/assets/video/4/frame-1.webp"
+        },
+        {
+          "time": 297,
+          "image": "public/assets/video/4/frame-2.webp"
+        },
+        {
+          "time": 443,
+          "image": "public/assets/video/4/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "video-5",
+      "category": "video",
+      "number": 5,
+      "featured": true,
+      "hidden": false,
+      "title": "רשות הטבע והגנים - סכנת הכחדת הנשרים במדינה",
+      "tags": [],
+      "description": "",
+      "video": "/portfolio-media-3/video/5.mp4",
+      "cover": "public/assets/video/5/cover.webp",
+      "duration": "3:53",
+      "seconds": 233.2,
+      "frames": [
+        {
+          "time": 47.0,
+          "image": "public/assets/video/5/frame-1.webp"
+        },
+        {
+          "time": 125.4,
+          "image": "public/assets/video/5/frame-2.webp"
+        },
+        {
+          "time": 171.0,
+          "image": "public/assets/video/5/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "video-6",
+      "category": "video",
+      "number": 6,
+      "featured": false,
+      "hidden": false,
+      "title": "מיינט - דניאל יוצא לסיור קולינרי בבאר שבע",
+      "tags": [],
+      "description": "",
+      "video": "/portfolio-media-3/video/6.mp4",
+      "cover": "public/assets/video/6/cover.webp",
+      "duration": "6:19",
+      "seconds": 379.6,
+      "frames": [
+        {
+          "time": 66,
+          "image": "public/assets/video/6/frame-1.webp"
+        },
+        {
+          "time": 177,
+          "image": "public/assets/video/6/frame-2.webp"
+        },
+        {
+          "time": 307,
+          "image": "public/assets/video/6/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "video-7",
+      "category": "video",
+      "number": 7,
+      "featured": false,
+      "hidden": false,
+      "title": "מפעל כתר - למען החברה הערבית - ״עובדים יחד, חיים יחד״",
+      "tags": [],
+      "description": "",
+      "video": "/portfolio-media-2/video/7.mp4",
+      "cover": "public/assets/video/7/cover.webp",
+      "duration": "3:42",
+      "seconds": 222.64,
+      "frames": [
+        {
+          "time": 59.5,
+          "image": "public/assets/video/7/frame-1.webp"
+        },
+        {
+          "time": 91.5,
+          "image": "public/assets/video/7/frame-2.webp"
+        },
+        {
+          "time": 166.9,
+          "image": "public/assets/video/7/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "video-8",
+      "category": "video",
+      "number": 8,
+      "featured": false,
+      "hidden": false,
+      "title": "מיינט - המבוגרים מתמודדים עם המושגים של הדור הצעיר",
+      "tags": [],
+      "description": "",
+      "video": "/portfolio-media-3/video/8.mp4",
+      "cover": "public/assets/video/8/cover.webp",
+      "duration": "4:11",
+      "seconds": 251.84,
+      "frames": [
+        {
+          "time": 73.9,
+          "image": "public/assets/video/8/frame-1.webp"
+        },
+        {
+          "time": 104.1,
+          "image": "public/assets/video/8/frame-2.webp"
+        },
+        {
+          "time": 178.3,
+          "image": "public/assets/video/8/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "video-9",
+      "category": "video",
+      "number": 9,
+      "featured": false,
+      "hidden": false,
+      "title": "המזנון - אייל שני",
+      "tags": [],
+      "description": "",
+      "video": "/portfolio-media-3/video/9.mp4",
+      "cover": "public/assets/video/9/cover.webp",
+      "duration": "5:10",
+      "seconds": 310.31,
+      "frames": [
+        {
+          "time": 86.5,
+          "image": "public/assets/video/9/frame-1.webp"
+        },
+        {
+          "time": 182.2,
+          "image": "public/assets/video/9/frame-2.webp"
+        },
+        {
+          "time": 236.7,
+          "image": "public/assets/video/9/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "video-10",
+      "category": "video",
+      "number": 10,
+      "featured": false,
+      "hidden": false,
+      "title": "מטבחי זיו",
+      "tags": [],
+      "description": "",
+      "video": "/portfolio-media-3/video/10.mp4",
+      "cover": "public/assets/video/10/cover.webp",
+      "duration": "2:33",
+      "seconds": 153.12,
+      "frames": [
+        {
+          "time": 33.2,
+          "image": "public/assets/video/10/frame-1.webp"
+        },
+        {
+          "time": 69.3,
+          "image": "public/assets/video/10/frame-2.webp"
+        },
+        {
+          "time": 123.6,
+          "image": "public/assets/video/10/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "video-11",
+      "category": "video",
+      "number": 11,
+      "featured": false,
+      "hidden": false,
+      "title": "יוחננוף - משפחה אחת, נותנים לקהילה.",
+      "tags": [],
+      "description": "",
+      "video": "/portfolio-media-3/video/11.mp4",
+      "cover": "public/assets/video/11/cover.webp",
+      "duration": "2:51",
+      "seconds": 171.07,
+      "frames": [
+        {
+          "time": 32.3,
+          "image": "public/assets/video/11/frame-1.webp"
+        },
+        {
+          "time": 71.7,
+          "image": "public/assets/video/11/frame-2.webp"
+        },
+        {
+          "time": 119.4,
+          "image": "public/assets/video/11/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "video-12",
+      "category": "video",
+      "number": 12,
+      "featured": false,
+      "hidden": false,
+      "title": "",
+      "tags": [],
+      "description": "",
+      "video": "/portfolio-media-3/video/12.mp4",
+      "cover": "public/assets/video/12/cover.webp",
+      "duration": "2:57",
+      "seconds": 177.33,
+      "frames": [
+        {
+          "time": 34.6,
+          "image": "public/assets/video/12/frame-1.webp"
+        },
+        {
+          "time": 77.4,
+          "image": "public/assets/video/12/frame-2.webp"
+        },
+        {
+          "time": 131.5,
+          "image": "public/assets/video/12/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "video-13",
+      "category": "video",
+      "number": 13,
+      "featured": false,
+      "hidden": false,
+      "title": "",
+      "tags": [],
+      "description": "",
+      "video": "/portfolio-media-3/video/13.mp4",
+      "cover": "public/assets/video/13/cover.webp",
+      "duration": "1:29",
+      "seconds": 89.12,
+      "frames": [
+        {
+          "time": 22.4,
+          "image": "public/assets/video/13/frame-1.webp"
+        },
+        {
+          "time": 38.8,
+          "image": "public/assets/video/13/frame-2.webp"
+        },
+        {
+          "time": 70.0,
+          "image": "public/assets/video/13/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "video-14",
+      "category": "video",
+      "number": 14,
+      "featured": false,
+      "hidden": false,
+      "title": "",
+      "tags": [],
+      "description": "",
+      "video": "/portfolio-media-3/video/14.mp4",
+      "cover": "public/assets/video/14/cover.webp",
+      "duration": "2:16",
+      "seconds": 136.6,
+      "frames": [
+        {
+          "time": 22.6,
+          "image": "public/assets/video/14/frame-1.webp"
+        },
+        {
+          "time": 57.7,
+          "image": "public/assets/video/14/frame-2.webp"
+        },
+        {
+          "time": 109.9,
+          "image": "public/assets/video/14/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "video-15",
+      "category": "video",
+      "number": 15,
+      "featured": false,
+      "hidden": false,
+      "title": "",
+      "tags": [],
+      "description": "",
+      "video": "/portfolio-media-3/video/15.mp4",
+      "cover": "public/assets/video/15/cover.webp",
+      "duration": "2:48",
+      "seconds": 168.2,
+      "frames": [
+        {
+          "time": 42.4,
+          "image": "public/assets/video/15/frame-1.webp"
+        },
+        {
+          "time": 74.8,
+          "image": "public/assets/video/15/frame-2.webp"
+        },
+        {
+          "time": 141.1,
+          "image": "public/assets/video/15/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "video-16",
+      "category": "video",
+      "number": 16,
+      "featured": false,
+      "hidden": false,
+      "title": "",
+      "tags": [],
+      "description": "",
+      "video": "/portfolio-media-3/video/16/index.m3u8",
+      "cover": "public/assets/video/16/cover.webp",
+      "duration": "3:09",
+      "seconds": 189.88,
+      "frames": [
+        {
+          "time": 35.8,
+          "image": "public/assets/video/16/frame-1.webp"
+        },
+        {
+          "time": 101.0,
+          "image": "public/assets/video/16/frame-2.webp"
+        },
+        {
+          "time": 146.1,
+          "image": "public/assets/video/16/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "video-17",
+      "category": "video",
+      "number": 17,
+      "featured": false,
+      "hidden": false,
+      "title": "",
+      "tags": [],
+      "description": "",
+      "video": "/portfolio-media-3/video/17.mp4",
+      "cover": "public/assets/video/17/cover.webp",
+      "duration": "2:34",
+      "seconds": 154.48,
+      "frames": [
+        {
+          "time": 34.3,
+          "image": "public/assets/video/17/frame-1.webp"
+        },
+        {
+          "time": 73.8,
+          "image": "public/assets/video/17/frame-2.webp"
+        },
+        {
+          "time": 110.9,
+          "image": "public/assets/video/17/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "video-18",
+      "category": "video",
+      "number": 18,
+      "featured": false,
+      "hidden": false,
+      "title": "",
+      "tags": [],
+      "description": "",
+      "video": "/portfolio-media-3/video/18.mp4",
+      "cover": "public/assets/video/18/cover.webp",
+      "duration": "3:54",
+      "seconds": 234.96,
+      "frames": [
+        {
+          "time": 62.6,
+          "image": "public/assets/video/18/frame-1.webp"
+        },
+        {
+          "time": 117.8,
+          "image": "public/assets/video/18/frame-2.webp"
+        },
+        {
+          "time": 163.6,
+          "image": "public/assets/video/18/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "video-19",
+      "category": "video",
+      "number": 19,
+      "featured": false,
+      "hidden": false,
+      "title": "",
+      "tags": [],
+      "description": "",
+      "video": "/portfolio-media-3/video/19.mp4",
+      "cover": "public/assets/video/19/cover.webp",
+      "duration": "3:42",
+      "seconds": 222.32,
+      "frames": [
+        {
+          "time": 56.4,
+          "image": "public/assets/video/19/frame-1.webp"
+        },
+        {
+          "time": 128.0,
+          "image": "public/assets/video/19/frame-2.webp"
+        },
+        {
+          "time": 164.7,
+          "image": "public/assets/video/19/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "video-20",
+      "category": "video",
+      "number": 20,
+      "featured": false,
+      "hidden": false,
+      "title": "",
+      "tags": [],
+      "description": "",
+      "video": "/portfolio-media-3/video/20.mp4",
+      "cover": "public/assets/video/20/cover.webp",
+      "duration": "3:10",
+      "seconds": 190.36,
+      "frames": [
+        {
+          "time": 39.1,
+          "image": "public/assets/video/20/frame-1.webp"
+        },
+        {
+          "time": 93.0,
+          "image": "public/assets/video/20/frame-2.webp"
+        },
+        {
+          "time": 152.2,
+          "image": "public/assets/video/20/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "video-21",
+      "category": "video",
+      "number": 21,
+      "featured": false,
+      "hidden": false,
+      "title": "",
+      "tags": [],
+      "description": "",
+      "video": "/portfolio-media-3/video/21.mp4",
+      "cover": "public/assets/video/21/cover.webp",
+      "duration": "2:25",
+      "seconds": 145.16,
+      "frames": [
+        {
+          "time": 46.4,
+          "image": "public/assets/video/21/frame-1.webp"
+        },
+        {
+          "time": 66.1,
+          "image": "public/assets/video/21/frame-2.webp"
+        },
+        {
+          "time": 122.8,
+          "image": "public/assets/video/21/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "video-22",
+      "category": "video",
+      "number": 22,
+      "featured": false,
+      "hidden": false,
+      "title": "",
+      "tags": [],
+      "description": "",
+      "video": "/portfolio-media-4/video/22/index.m3u8",
+      "cover": "public/assets/video/22/cover.webp",
+      "duration": "6:25",
+      "seconds": 385.35,
+      "frames": [
+        {
+          "time": 100.6,
+          "image": "public/assets/video/22/frame-1.webp"
+        },
+        {
+          "time": 205.4,
+          "image": "public/assets/video/22/frame-2.webp"
+        },
+        {
+          "time": 260.0,
+          "image": "public/assets/video/22/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "video-23",
+      "category": "video",
+      "number": 23,
+      "featured": false,
+      "hidden": false,
+      "title": "",
+      "tags": [],
+      "description": "",
+      "video": "/portfolio-media-4/video/23.mp4",
+      "cover": "public/assets/video/23/cover.webp",
+      "duration": "5:43",
+      "seconds": 343.41,
+      "frames": [
+        {
+          "time": 71.7,
+          "image": "public/assets/video/23/frame-1.webp"
+        },
+        {
+          "time": 165.1,
+          "image": "public/assets/video/23/frame-2.webp"
+        },
+        {
+          "time": 268.7,
+          "image": "public/assets/video/23/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "video-24",
+      "category": "video",
+      "number": 24,
+      "featured": false,
+      "hidden": false,
+      "title": "",
+      "tags": [],
+      "description": "",
+      "video": "/portfolio-media-4/video/24.mp4",
+      "cover": "public/assets/video/24/cover.webp",
+      "duration": "4:15",
+      "seconds": 255.79,
+      "frames": [
+        {
+          "time": 40.4,
+          "image": "public/assets/video/24/frame-1.webp"
+        },
+        {
+          "time": 146.6,
+          "image": "public/assets/video/24/frame-2.webp"
+        },
+        {
+          "time": 208.6,
+          "image": "public/assets/video/24/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "video-25",
+      "category": "video",
+      "number": 25,
+      "featured": false,
+      "hidden": false,
+      "title": "",
+      "tags": [],
+      "description": "",
+      "video": "/portfolio-media-4/video/25.mp4",
+      "cover": "public/assets/video/25/cover.webp",
+      "duration": "4:34",
+      "seconds": 274.64,
+      "frames": [
+        {
+          "time": 59.2,
+          "image": "public/assets/video/25/frame-1.webp"
+        },
+        {
+          "time": 151.4,
+          "image": "public/assets/video/25/frame-2.webp"
+        },
+        {
+          "time": 233.5,
+          "image": "public/assets/video/25/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "video-26",
+      "category": "video",
+      "number": 26,
+      "featured": false,
+      "hidden": false,
+      "title": "",
+      "tags": [],
+      "description": "",
+      "video": "/portfolio-media-4/video/26.mp4",
+      "cover": "public/assets/video/26/cover.webp",
+      "duration": "2:15",
+      "seconds": 135.0,
+      "frames": [
+        {
+          "time": 21.0,
+          "image": "public/assets/video/26/frame-1.webp"
+        },
+        {
+          "time": 76.8,
+          "image": "public/assets/video/26/frame-2.webp"
+        },
+        {
+          "time": 111.1,
+          "image": "public/assets/video/26/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "video-27",
+      "category": "video",
+      "number": 27,
+      "featured": false,
+      "hidden": false,
+      "title": "",
+      "tags": [],
+      "description": "",
+      "video": "/portfolio-media-4/video/27.mp4",
+      "cover": "public/assets/video/27/cover.webp",
+      "duration": "2:00",
+      "seconds": 120.16,
+      "frames": [
+        {
+          "time": 33.2,
+          "image": "public/assets/video/27/frame-1.webp"
+        },
+        {
+          "time": 66.8,
+          "image": "public/assets/video/27/frame-2.webp"
+        },
+        {
+          "time": 88.0,
+          "image": "public/assets/video/27/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "video-28",
+      "category": "video",
+      "number": 28,
+      "featured": false,
+      "hidden": false,
+      "title": "",
+      "tags": [],
+      "description": "",
+      "video": "/portfolio-media-4/video/28.mp4",
+      "cover": "public/assets/video/28/cover.webp",
+      "duration": "2:37",
+      "seconds": 157.36,
+      "frames": [
+        {
+          "time": 23.0,
+          "image": "public/assets/video/28/frame-1.webp"
+        },
+        {
+          "time": 82.8,
+          "image": "public/assets/video/28/frame-2.webp"
+        },
+        {
+          "time": 118.4,
+          "image": "public/assets/video/28/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "video-29",
+      "category": "video",
+      "number": 29,
+      "featured": false,
+      "hidden": false,
+      "title": "",
+      "tags": [],
+      "description": "",
+      "video": "/portfolio-media-4/video/29.mp4",
+      "cover": "public/assets/video/29/cover.webp",
+      "duration": "2:51",
+      "seconds": 171.71,
+      "frames": [
+        {
+          "time": 44.5,
+          "image": "public/assets/video/29/frame-1.webp"
+        },
+        {
+          "time": 71.5,
+          "image": "public/assets/video/29/frame-2.webp"
+        },
+        {
+          "time": 139.3,
+          "image": "public/assets/video/29/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "video-30",
+      "category": "video",
+      "number": 30,
+      "featured": false,
+      "hidden": false,
+      "title": "",
+      "tags": [],
+      "description": "",
+      "video": "/portfolio-media-4/video/30.mp4",
+      "cover": "public/assets/video/30/cover.webp",
+      "duration": "3:57",
+      "seconds": 237.24,
+      "frames": [
+        {
+          "time": 70.3,
+          "image": "public/assets/video/30/frame-1.webp"
+        },
+        {
+          "time": 128.2,
+          "image": "public/assets/video/30/frame-2.webp"
+        },
+        {
+          "time": 167.5,
+          "image": "public/assets/video/30/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "video-31",
+      "category": "video",
+      "number": 31,
+      "featured": false,
+      "hidden": false,
+      "title": "",
+      "tags": [],
+      "description": "",
+      "video": "/portfolio-media-4/video/31.mp4",
+      "cover": "public/assets/video/31/cover.webp",
+      "duration": "3:57",
+      "seconds": 237.07,
+      "frames": [
+        {
+          "time": 41.8,
+          "image": "public/assets/video/31/frame-1.webp"
+        },
+        {
+          "time": 124.7,
+          "image": "public/assets/video/31/frame-2.webp"
+        },
+        {
+          "time": 167.8,
+          "image": "public/assets/video/31/frame-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "video-32",
+      "category": "video",
+      "number": 32,
+      "featured": false,
+      "hidden": false,
+      "title": "",
+      "tags": [],
+      "description": "",
+      "video": "/portfolio-media-4/video/32.mp4",
+      "cover": "public/assets/video/32/cover.webp",
+      "duration": "3:36",
+      "seconds": 216.16,
+      "frames": [
+        {
+          "time": 31.3,
+          "image": "public/assets/video/32/frame-1.webp"
+        },
+        {
+          "time": 121.3,
+          "image": "public/assets/video/32/frame-2.webp"
+        },
+        {
+          "time": 178.3,
+          "image": "public/assets/video/32/frame-3.webp"
+        }
+      ]
+    }
+  ]
+}

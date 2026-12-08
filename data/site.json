@@ -1,0 +1,181 @@
+{
+  "name": "יפית",
+  "about": [
+    "קוראים לי יפית, ואני עורכת וידאו ויוצרת תוכן ב-AI עם למעלה מ-10 שנות ניסיון בתחום. בעבודות שלי אני משלבת חשיבה יצירתית, עריכה מדויקת וסטוריטלינג, מתוך אמונה שמאחורי כל סרטון טוב עומד סיפור טוב.",
+    "כאוטודידקטית, אני נמצאת בתהליך מתמיד של למידה, התפתחות וחקירת טכנולוגיות חדשות בעולם הבינה המלאכותית, תוך הרחבת גבולות היצירה שלי. המטרה שלי היא להפוך רעיונות לחוויות ויזואליות שמעוררות רגש, סקרנות ונשארות בזיכרון."
+  ],
+  "whatsapp": "972506830523",
+  "whatsappMessage": "היי יפית, הגעתי מהאתר שלך ואשמח לדבר על פרויקט",
+  "heroLoop": "assets/hero/showreel-loop.mp4",
+  "heroPoster": "assets/hero/poster.jpg",
+  "showreel": "",
+  "showreelSoon": "יעלה בקרוב",
+  "social": {},
+  "tools": [
+    {
+      "name": "Premiere Pro",
+      "slug": "premiere-pro",
+      "short": "Pr",
+      "icon": "assets/tools/premiere-pro.png"
+    },
+    {
+      "name": "After Effects",
+      "slug": "after-effects",
+      "short": "Ae",
+      "icon": "assets/tools/after-effects.png"
+    },
+    {
+      "name": "Photoshop",
+      "slug": "photoshop",
+      "short": "Ps",
+      "icon": "assets/tools/photoshop.png"
+    },
+    {
+      "name": "ChatGPT",
+      "slug": "chatgpt",
+      "short": "GPT",
+      "icon": "assets/tools/chatgpt.png"
+    },
+    {
+      "name": "Claude",
+      "slug": "claude",
+      "short": "Cl",
+      "icon": "assets/tools/claude.png"
+    },
+    {
+      "name": "Gemini",
+      "slug": "gemini",
+      "short": "Ge",
+      "icon": "assets/tools/gemini.png"
+    },
+    {
+      "name": "Kling",
+      "slug": "kling",
+      "short": "Kl",
+      "icon": "assets/tools/kling.png"
+    },
+    {
+      "name": "Higgsfield",
+      "slug": "higgsfield",
+      "short": "H",
+      "icon": "assets/tools/higgsfield.png"
+    }
+  ],
+  "portrait": "",
+  "clients": [
+    {
+      "name": "ynet",
+      "logo": "public/assets/clients/ynet.png"
+    },
+    {
+      "name": "i24NEWS",
+      "logo": "public/assets/clients/i24.png"
+    },
+    {
+      "name": "ILTV News",
+      "logo": "public/assets/clients/iltv.png"
+    },
+    {
+      "name": "ידיעות אחרונות",
+      "logo": "public/assets/clients/yedioth.png"
+    },
+    {
+      "name": "בנק הפועלים",
+      "logo": "public/assets/clients/hapoalim.png"
+    },
+    {
+      "name": "התעשייה האווירית",
+      "logo": "public/assets/clients/iai.png"
+    },
+    {
+      "name": "הסוכנות היהודית",
+      "logo": "public/assets/clients/jewish-agency.png"
+    },
+    {
+      "name": "איחוד הצלה",
+      "logo": "public/assets/clients/united-hatzalah.png"
+    },
+    {
+      "name": "קק״ל",
+      "logo": "public/assets/clients/kkl.png"
+    },
+    {
+      "name": "רשות הטבע והגנים",
+      "logo": "public/assets/clients/parks.png"
+    },
+    {
+      "name": "הרשות הלאומית לבטיחות בדרכים",
+      "logo": "public/assets/clients/ralbad.png"
+    },
+    {
+      "name": "מטבחי זיו",
+      "logo": "public/assets/clients/ziv.png"
+    },
+    {
+      "name": "ספרינג",
+      "logo": "public/assets/clients/spring.png"
+    }
+  ],
+  "heroLoops": [
+    {
+      "video": "assets/hero/loops/ai-1.mp4",
+      "poster": "assets/hero/loops/ai-1.jpg",
+      "full": "public/assets/ai/1/video.mp4",
+      "portrait": false
+    },
+    {
+      "video": "assets/hero/loops/ai-2.mp4",
+      "poster": "assets/hero/loops/ai-2.jpg",
+      "full": "public/assets/ai/2/video.mp4",
+      "portrait": true
+    },
+    {
+      "video": "assets/hero/loops/ai-3.mp4",
+      "poster": "assets/hero/loops/ai-3.jpg",
+      "full": "public/assets/ai/3/video.mp4",
+      "portrait": true
+    },
+    {
+      "video": "assets/hero/loops/ai-4.mp4",
+      "poster": "assets/hero/loops/ai-4.jpg",
+      "full": "public/assets/ai/4/video.mp4",
+      "portrait": false
+    },
+    {
+      "video": "assets/hero/loops/ai-5.mp4",
+      "poster": "assets/hero/loops/ai-5.jpg",
+      "full": "public/assets/ai/5/video.mp4",
+      "portrait": false
+    },
+    {
+      "video": "assets/hero/loops/ai-6.mp4",
+      "poster": "assets/hero/loops/ai-6.jpg",
+      "full": "public/assets/ai/6/video.mp4",
+      "portrait": true
+    },
+    {
+      "video": "assets/hero/loops/ai-7.mp4",
+      "poster": "assets/hero/loops/ai-7.jpg",
+      "full": "public/assets/ai/7/video.mp4",
+      "portrait": false
+    },
+    {
+      "video": "assets/hero/loops/ai-8.mp4",
+      "poster": "assets/hero/loops/ai-8.jpg",
+      "full": "public/assets/ai/8/video.mp4",
+      "portrait": false
+    },
+    {
+      "video": "assets/hero/loops/ai-9.mp4",
+      "poster": "assets/hero/loops/ai-9.jpg",
+      "full": "public/assets/ai/9/video.mp4",
+      "portrait": true
+    },
+    {
+      "video": "assets/hero/loops/ai-10.mp4",
+      "poster": "assets/hero/loops/ai-10.jpg",
+      "full": "public/assets/ai/10/video.mp4",
+      "portrait": false
+    }
+  ]
+}
