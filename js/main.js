@@ -1,4 +1,4 @@
-import { play, destroy } from './player.js';
+import { play, destroy, hoverPreview } from './player.js';
 
 const $ = (selector) => document.querySelector(selector);
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -41,6 +41,7 @@ function projectBlock(project) {
     el('span', { class: 'play-big', 'aria-hidden': 'true' }),
     el('span', { class: 'duration' }, project.duration));
   cover.addEventListener('click', () => play(stage, media).focus());
+  hoverPreview(cover, project.preview);
   stage.append(cover);
 
   const frames = el('div', { class: 'frames' }, ...project.frames.map((frame) => {
@@ -60,11 +61,11 @@ function projectBlock(project) {
     if (img.naturalHeight > img.naturalWidth) frames.classList.add('portrait');
   }));
 
-  const info = el('div', { class: 'info' },
-    el('h3', { class: project.title ? null : 'placeholder' }, project.title || 'שם הסרטון'),
+  // only what was filled in is shown; a video with no text is just the video
+  const info = (project.title || project.tags.length || project.description) && el('div', { class: 'info' },
+    project.title && el('h3', {}, project.title),
     project.tags.length && el('ul', { class: 'tags' }, ...project.tags.map((tag) => el('li', {}, tag))),
-    el('p', { class: project.description ? 'description' : 'description placeholder' },
-      project.description || 'כאן יופיע תיאור הסרטון.'));
+    project.description && el('p', { class: 'description' }, project.description));
 
   const gallery = project.frames.length && el('div', { class: 'gallery' },
     el('p', { class: 'frames-label' }, 'רגעים מתוך הסרטון · לחצו על תמונה לצפייה משם ▶\uFE0E'), frames);
@@ -248,14 +249,15 @@ function renderSite(site) {
   setupShowreel(site);
 }
 
-// until "showreel" is set in site.json, the button opens a "coming soon" slide
-function setupShowreel({ showreel, showreelSoon }) {
+// the button stays off the page until "showreel" is set in site.json
+function setupShowreel({ showreel }) {
+  if (!showreel) return;
   const dialog = $('#lightbox');
   const stage = $('#lightbox-stage');
+  $('#showreel-btn').hidden = false;
   $('#showreel-btn').addEventListener('click', () => {
     dialog.showModal();
-    if (showreel) play(stage, { src: showreel, title: 'שואוריל' });
-    else stage.replaceChildren(el('p', { class: 'soon-slide' }, showreelSoon));
+    play(stage, { src: showreel, title: 'שואוריל' });
   });
   // closes on the X button, on a click outside the video, and on Esc (native)
   dialog.addEventListener('click', (event) => {

@@ -27,7 +27,9 @@
           "time": 52,
           "image": "public/assets/ai/1/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/ai/1/preview.mp4",
+      "previewFrom": 19
     },
     {
       "id": "ai-2",
@@ -56,7 +58,9 @@
           "time": 24,
           "image": "public/assets/ai/2/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/ai/2/preview.mp4",
+      "previewFrom": 8
     },
     {
       "id": "ai-3",
@@ -85,7 +89,9 @@
           "time": 31,
           "image": "public/assets/ai/3/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/ai/3/preview.mp4",
+      "previewFrom": 9
     },
     {
       "id": "ai-4",
@@ -114,7 +120,9 @@
           "time": 297,
           "image": "public/assets/ai/4/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/ai/4/preview.mp4",
+      "previewFrom": 36
     },
     {
       "id": "ai-5",
@@ -143,7 +151,9 @@
           "time": 120,
           "image": "public/assets/ai/5/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/ai/5/preview.mp4",
+      "previewFrom": 38
     },
     {
       "id": "ai-6",
@@ -172,7 +182,9 @@
           "time": 40,
           "image": "public/assets/ai/6/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/ai/6/preview.mp4",
+      "previewFrom": 4
     },
     {
       "id": "ai-7",
@@ -201,7 +213,9 @@
           "time": 39,
           "image": "public/assets/ai/7/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/ai/7/preview.mp4",
+      "previewFrom": 16
     },
     {
       "id": "ai-8",
@@ -230,7 +244,9 @@
           "time": 22,
           "image": "public/assets/ai/8/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/ai/8/preview.mp4",
+      "previewFrom": 12
     },
     {
       "id": "ai-9",
@@ -259,7 +275,9 @@
           "time": 25,
           "image": "public/assets/ai/9/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/ai/9/preview.mp4",
+      "previewFrom": 3
     },
     {
       "id": "ai-10",
@@ -288,7 +306,9 @@
           "time": 18,
           "image": "public/assets/ai/10/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/ai/10/preview.mp4",
+      "previewFrom": 1
     },
     {
       "id": "video-1",
@@ -317,7 +337,9 @@
           "time": 158,
           "image": "public/assets/video/1/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/video/1/preview.mp4",
+      "previewFrom": 41
     },
     {
       "id": "video-2",
@@ -346,7 +368,9 @@
           "time": 180,
           "image": "public/assets/video/2/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/video/2/preview.mp4",
+      "previewFrom": 26
     },
     {
       "id": "video-3",
@@ -375,7 +399,9 @@
           "time": 185,
           "image": "public/assets/video/3/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/video/3/preview.mp4",
+      "previewFrom": 47
     },
     {
       "id": "video-4",
@@ -404,7 +430,9 @@
           "time": 443,
           "image": "public/assets/video/4/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/video/4/preview.mp4",
+      "previewFrom": 138
     },
     {
       "id": "video-5",
@@ -433,7 +461,9 @@
           "time": 171.0,
           "image": "public/assets/video/5/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/video/5/preview.mp4",
+      "previewFrom": 47.0
     },
     {
       "id": "video-6",
@@ -462,7 +492,9 @@
           "time": 307,
           "image": "public/assets/video/6/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/video/6/preview.mp4",
+      "previewFrom": 66
     },
     {
       "id": "video-7",
@@ -491,7 +523,9 @@
           "time": 166.9,
           "image": "public/assets/video/7/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/video/7/preview.mp4",
+      "previewFrom": 59.5
     },
     {
       "id": "video-8",
@@ -520,7 +554,9 @@
           "time": 178.3,
           "image": "public/assets/video/8/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/video/8/preview.mp4",
+      "previewFrom": 73.9
     },
     {
       "id": "video-9",
@@ -549,7 +585,9 @@
           "time": 236.7,
           "image": "public/assets/video/9/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/video/9/preview.mp4",
+      "previewFrom": 86.5
     },
     {
       "id": "video-10",
@@ -578,7 +616,9 @@
           "time": 123.6,
           "image": "public/assets/video/10/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/video/10/preview.mp4",
+      "previewFrom": 33.2
     },
     {
       "id": "video-11",
@@ -607,7 +647,9 @@
           "time": 119.4,
           "image": "public/assets/video/11/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/video/11/preview.mp4",
+      "previewFrom": 32.3
     },
     {
       "id": "video-12",
@@ -636,7 +678,9 @@
           "time": 131.5,
           "image": "public/assets/video/12/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/video/12/preview.mp4",
+      "previewFrom": 34.6
     },
     {
       "id": "video-13",
@@ -665,7 +709,9 @@
           "time": 70.0,
           "image": "public/assets/video/13/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/video/13/preview.mp4",
+      "previewFrom": 22.4
     },
     {
       "id": "video-14",
@@ -694,7 +740,9 @@
           "time": 109.9,
           "image": "public/assets/video/14/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/video/14/preview.mp4",
+      "previewFrom": 22.6
     },
     {
       "id": "video-15",
@@ -723,7 +771,9 @@
           "time": 141.1,
           "image": "public/assets/video/15/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/video/15/preview.mp4",
+      "previewFrom": 42.4
     },
     {
       "id": "video-16",
@@ -752,7 +802,9 @@
           "time": 146.1,
           "image": "public/assets/video/16/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/video/16/preview.mp4",
+      "previewFrom": 35.8
     },
     {
       "id": "video-17",
@@ -781,7 +833,9 @@
           "time": 110.9,
           "image": "public/assets/video/17/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/video/17/preview.mp4",
+      "previewFrom": 34.3
     },
     {
       "id": "video-18",
@@ -810,7 +864,9 @@
           "time": 163.6,
           "image": "public/assets/video/18/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/video/18/preview.mp4",
+      "previewFrom": 62.6
     },
     {
       "id": "video-19",
@@ -839,7 +895,9 @@
           "time": 164.7,
           "image": "public/assets/video/19/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/video/19/preview.mp4",
+      "previewFrom": 56.4
     },
     {
       "id": "video-20",
@@ -868,7 +926,9 @@
           "time": 152.2,
           "image": "public/assets/video/20/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/video/20/preview.mp4",
+      "previewFrom": 39.1
     },
     {
       "id": "video-21",
@@ -897,7 +957,9 @@
           "time": 122.8,
           "image": "public/assets/video/21/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/video/21/preview.mp4",
+      "previewFrom": 46.4
     },
     {
       "id": "video-22",
@@ -926,7 +988,9 @@
           "time": 260.0,
           "image": "public/assets/video/22/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/video/22/preview.mp4",
+      "previewFrom": 100.6
     },
     {
       "id": "video-23",
@@ -955,7 +1019,9 @@
           "time": 268.7,
           "image": "public/assets/video/23/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/video/23/preview.mp4",
+      "previewFrom": 71.7
     },
     {
       "id": "video-24",
@@ -984,7 +1050,9 @@
           "time": 208.6,
           "image": "public/assets/video/24/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/video/24/preview.mp4",
+      "previewFrom": 40.4
     },
     {
       "id": "video-25",
@@ -1013,7 +1081,9 @@
           "time": 233.5,
           "image": "public/assets/video/25/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/video/25/preview.mp4",
+      "previewFrom": 59.2
     },
     {
       "id": "video-26",
@@ -1042,7 +1112,9 @@
           "time": 111.1,
           "image": "public/assets/video/26/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/video/26/preview.mp4",
+      "previewFrom": 21.0
     },
     {
       "id": "video-27",
@@ -1071,7 +1143,9 @@
           "time": 88.0,
           "image": "public/assets/video/27/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/video/27/preview.mp4",
+      "previewFrom": 33.2
     },
     {
       "id": "video-28",
@@ -1100,7 +1174,9 @@
           "time": 118.4,
           "image": "public/assets/video/28/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/video/28/preview.mp4",
+      "previewFrom": 23.0
     },
     {
       "id": "video-29",
@@ -1129,7 +1205,9 @@
           "time": 139.3,
           "image": "public/assets/video/29/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/video/29/preview.mp4",
+      "previewFrom": 44.5
     },
     {
       "id": "video-30",
@@ -1158,7 +1236,9 @@
           "time": 167.5,
           "image": "public/assets/video/30/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/video/30/preview.mp4",
+      "previewFrom": 70.3
     },
     {
       "id": "video-31",
@@ -1187,7 +1267,9 @@
           "time": 167.8,
           "image": "public/assets/video/31/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/video/31/preview.mp4",
+      "previewFrom": 41.8
     },
     {
       "id": "video-32",
@@ -1216,7 +1298,9 @@
           "time": 178.3,
           "image": "public/assets/video/32/frame-3.webp"
         }
-      ]
+      ],
+      "preview": "public/assets/video/32/preview.mp4",
+      "previewFrom": 31.3
     }
   ]
 }

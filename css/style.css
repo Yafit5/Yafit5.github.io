@@ -32,20 +32,28 @@ h2 { color: var(--accent); font-size: clamp(1.8rem, 3.6vw, 2.8rem); }
 .ruled { display: flex; align-items: center; justify-content: center; gap: clamp(12px, 2.5vw, 24px); margin-bottom: 40px; text-align: center; }
 .ruled::before, .ruled::after { content: ""; flex: 1; min-width: 20px; height: 1px; background: var(--line); }
 #tools, #works, #clients { border-top: 0; }
-#tools { padding-bottom: 0; }
-#works { padding-top: 24px; }
+#clients { padding-top: 0; }
 
 .arc { fill: none; stroke: var(--accent); stroke-width: 1.5; pointer-events: none; filter: drop-shadow(0 0 10px rgba(232, 164, 122, .8)); }
 .arc path + path { opacity: .35; }
 
 /* ---------- top contact button ---------- */
 .top-contact {
-  position: fixed; top: 14px; inset-inline-end: var(--gutter); z-index: 20;
+  position: absolute; top: 14px; inset-inline-end: var(--gutter); z-index: 20;
   display: grid; place-items: center; min-height: 44px; padding-inline: 22px;
   border: 1px solid var(--line); border-radius: 99px; background: rgba(14, 14, 16, .85); backdrop-filter: blur(8px);
   transition: background-color .25s, color .25s;
 }
 .top-contact:hover { background: var(--accent); color: #1a120d; }
+
+/* ---------- floating WhatsApp bubble, always within reach ---------- */
+.wa-float {
+  position: fixed; z-index: 20; inset-inline-end: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  display: grid; place-items: center; width: 54px; height: 54px; border-radius: 50%;
+  background: #25d366; box-shadow: 0 6px 20px rgba(0, 0, 0, .45); transition: transform .25s;
+}
+.wa-float:hover { transform: scale(1.08); }
+.wa-float svg { width: 30px; height: 30px; fill: #fff; }
 
 /* ---------- hero ---------- */
 .hero { position: relative; min-height: 100svh; display: flex; align-items: center; overflow: hidden; isolation: isolate; }
@@ -90,10 +98,10 @@ h2 { color: var(--accent); font-size: clamp(1.8rem, 3.6vw, 2.8rem); }
   animation-delay: .8s;
 }
 @keyframes shine { 0% { background-position: 0 0, 0 0; } 40%, 100% { background-position: 100% 0, 0 0; } }
-.specialties { display: flex; flex-wrap: wrap; justify-content: center; row-gap: 6px; margin-block: 26px 40px; font-size: 1.15rem; }
+.specialties { display: flex; flex-wrap: wrap; justify-content: center; row-gap: 6px; margin-block: 26px 0; font-size: 1.15rem; }
 .specialties li { padding-inline: 18px; }
 .specialties li + li { border-inline-start: 1px solid var(--accent); }
-.showreel-btn { display: inline-flex; align-items: center; gap: 16px; min-height: 64px; font-size: 1.12rem; }
+.showreel-btn { display: inline-flex; align-items: center; gap: 16px; margin-top: 40px; min-height: 64px; font-size: 1.12rem; }
 .play-circle, .play-big {
   position: relative; display: block; flex: none; border-radius: 50%;
   width: 64px; height: 64px; border: 1.5px solid var(--accent);
@@ -146,7 +154,7 @@ h2 { color: var(--accent); font-size: clamp(1.8rem, 3.6vw, 2.8rem); }
 .tool-mark { display: grid; place-items: center; border: 2px solid #aaa; border-radius: 8px; font: 500 .7rem Heebo, sans-serif; color: #aaa; }
 
 /* ---------- works ---------- */
-.works-head { display: flex; flex-direction: column; gap: 28px; margin-bottom: 8px; }
+.works-head { display: flex; flex-direction: column; gap: 32px; margin-bottom: 16px; }
 .works-head .tabs { align-self: center; }
 .works-head h2 { margin-bottom: 0; }
 .tabs { display: flex; gap: 8px; }
@@ -157,10 +165,14 @@ h2 { color: var(--accent); font-size: clamp(1.8rem, 3.6vw, 2.8rem); }
 .project { max-width: 860px; margin-inline: auto; padding-block: 40px; }
 .project + .project { border-top: 1px solid var(--line); }
 .stage { margin-top: 18px; aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: #000; border: 1px solid var(--line); scroll-margin-block: 80px; }
+.project > .stage:first-child { margin-top: 0; }
 .stage video { width: 100%; height: 100%; object-fit: contain; }
 .cover { position: relative; display: block; width: 100%; height: 100%; }
 .cover img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
 .cover:hover img { transform: scale(1.025); }
+/* silent clip that fades in while the mouse is on the cover */
+.cover video.preview { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #000; opacity: 0; transition: opacity .35s; pointer-events: none; }
+.cover video.preview.on { opacity: 1; }
 .cover:focus-visible { outline-offset: -4px; }
 .play-big { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: 76px; height: 76px; border-color: #fff; background: rgba(0, 0, 0, .45); }
 .play-big::after { border-left-color: #fff; }
@@ -171,7 +183,6 @@ h2 { color: var(--accent); font-size: clamp(1.8rem, 3.6vw, 2.8rem); }
 .tags { display: flex; flex-wrap: wrap; margin-top: 8px; font-size: .92rem; color: var(--accent); }
 .tags li + li::before { content: "|"; margin-inline: 10px; opacity: .5; }
 .description { margin-top: 12px; color: var(--muted); }
-.placeholder { opacity: .45; }
 .frames { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
 .frames-label { margin-block: 16px 8px; font-size: .95rem; color: var(--muted); }
 .frames.portrait .frame { aspect-ratio: 9 / 16; }
@@ -220,11 +231,6 @@ h2 { color: var(--accent); font-size: clamp(1.8rem, 3.6vw, 2.8rem); }
 .lightbox::backdrop { background: rgba(0, 0, 0, .6); }
 .lightbox-stage { width: min(1100px, 100%, calc((100dvh - 128px) * 16 / 9)); aspect-ratio: 16 / 9; background: #000; }
 .lightbox-stage video { width: 100%; height: 100%; }
-.soon-slide {
-  display: grid; place-items: center; height: 100%; border: 1px solid var(--line); border-radius: 14px;
-  background: radial-gradient(ellipse at 50% 120%, rgba(232, 164, 122, .35), transparent 65%), var(--bg-soft);
-  color: var(--accent); font: 300 clamp(2rem, 6vw, 4rem)/1.2 Heebo, sans-serif; text-align: center;
-}
 .lightbox-close { position: absolute; top: 10px; inset-inline-end: 14px; width: 48px; height: 48px; font-size: 2rem; line-height: 1; }
 body:has(.lightbox[open]) { overflow: hidden; }
 
@@ -234,7 +240,6 @@ body:has(.lightbox[open]) { overflow: hidden; }
 
 /* ---------- responsive ---------- */
 @media (max-width: 900px) {
-  .top-contact { position: absolute; } /* scrolls away, so it never covers content */
   .about-grid { grid-template-columns: minmax(0, 1fr); }
   .about-text { border: 0; padding: 0; }
   .about-visual { display: none; }

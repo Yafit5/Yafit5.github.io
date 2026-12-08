@@ -3,8 +3,9 @@
 
 /** Puts a player inside `container` (once) and starts it, optionally from `time`. */
 export function play(container, { src, poster, title }, time) {
-  let video = container.querySelector('video');
+  let video = container.querySelector('video:not(.preview)');
   if (!video) {
+    destroy(container); // a hover preview may be inside the cover
     video = document.createElement('video');
     video.controls = true;
     video.playsInline = true;
@@ -24,6 +25,33 @@ export function play(container, { src, poster, title }, time) {
   return video;
 }
 
+/**
+ * Plays a short silent clip over `cover` while the mouse is on it. Only where there
+ * is a real mouse: on touch screens a tap plays the video itself.
+ */
+export function hoverPreview(cover, src) {
+  if (!src || !matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)').matches) return;
+  let wait;
+  cover.addEventListener('mouseenter', () => {
+    wait = setTimeout(() => {
+      const video = document.createElement('video');
+      video.className = 'preview';
+      video.muted = true;
+      video.loop = true;
+      video.playsInline = true;
+      video.setAttribute('aria-hidden', 'true');
+      video.addEventListener('playing', () => video.classList.add('on'), { once: true });
+      video.src = src;
+      cover.insertBefore(video, cover.querySelector('img + *'));
+      video.play().catch(() => {});
+    }, 150); // not for a mouse that is only passing over
+  });
+  cover.addEventListener('mouseleave', () => {
+    clearTimeout(wait);
+    destroy(cover);
+  });
+}
+
 /** Stops playback and downloading for every player inside `root`. */
 export function destroy(root) {
   root.querySelectorAll('video').forEach((video) => {
@@ -35,10 +63,10 @@ export function destroy(root) {
 }
 
 // Only one video the visitor started plays at a time. The background hero videos
-// are ignored both ways: each time they switch clips they fire "play" too.
+// and the silent hover previews are ignored both ways: they fire "play" too.
 document.addEventListener('play', (event) => {
-  if (event.target.classList.contains('hero-video')) return;
-  document.querySelectorAll('video:not(.hero-video)').forEach((video) => {
+  if (event.target.matches('.hero-video, .preview')) return;
+  document.querySelectorAll('video:not(.hero-video, .preview)').forEach((video) => {
     if (video !== event.target) video.pause();
   });
 }, true);

@@ -6,6 +6,17 @@
   <title>יפית | עריכת וידאו ויצירה ב-AI</title>
   <meta name="description" content="תיק העבודות של יפית: עריכת וידאו, יצירת תוכן ב-AI וסטוריטלינג ויזואלי.">
   <meta name="theme-color" content="#0E0E10">
+  <link rel="icon" type="image/png" href="assets/brand/icon-64.png">
+  <link rel="apple-touch-icon" href="assets/brand/icon-180.png">
+  <!-- picture and text shown when the link is shared; these need the full address (update it with a new domain) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yafit5.github.io/">
+  <meta property="og:title" content="יפית | עריכת וידאו ויצירה ב-AI">
+  <meta property="og:description" content="תיק העבודות של יפית: עריכת וידאו, יצירת תוכן ב-AI וסטוריטלינג ויזואלי.">
+  <meta property="og:image" content="https://yafit5.github.io/assets/brand/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600&family=Heebo:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -38,12 +49,28 @@
           <li>יצירת תוכן ב-AI</li>
           <li>סטוריטלינג ויזואלי</li>
         </ul>
-        <button class="showreel-btn" id="showreel-btn" type="button">
+        <button class="showreel-btn" id="showreel-btn" type="button" hidden>
           <span class="play-circle" aria-hidden="true"></span>
           <span>צפו בשואוריל שלי</span>
         </button>
       </div>
-      <a class="scroll-hint" href="#about" aria-label="גלילה להמשך"></a>
+      <a class="scroll-hint" href="#works" aria-label="גלילה להמשך"></a>
+    </section>
+
+    <section class="section" id="works">
+      <div class="wrap">
+        <div class="works-head">
+          <h2 class="ruled">עבודות נבחרות</h2>
+          <div class="tabs" role="tablist" aria-label="סוג העבודות">
+            <button type="button" role="tab" id="tab-ai" data-tab="ai" aria-controls="project-list">וידאו ב-AI</button>
+            <button type="button" role="tab" id="tab-video" data-tab="video" aria-controls="project-list">עריכת וידאו</button>
+          </div>
+        </div>
+        <div id="project-list" role="tabpanel"></div>
+        <div class="more">
+          <button class="btn" id="more-btn" type="button" aria-expanded="false" hidden>לעוד עבודות</button>
+        </div>
+      </div>
     </section>
 
     <section class="section about" id="about">
@@ -66,22 +93,6 @@
       </div>
     </section>
 
-    <section class="section" id="works">
-      <div class="wrap">
-        <div class="works-head">
-          <h2 class="ruled">עבודות נבחרות</h2>
-          <div class="tabs" role="tablist" aria-label="סוג העבודות">
-            <button type="button" role="tab" id="tab-ai" data-tab="ai" aria-controls="project-list">וידאו ב-AI</button>
-            <button type="button" role="tab" id="tab-video" data-tab="video" aria-controls="project-list">עריכת וידאו</button>
-          </div>
-        </div>
-        <div id="project-list" role="tabpanel"></div>
-        <div class="more">
-          <button class="btn" id="more-btn" type="button" aria-expanded="false" hidden>לעוד עבודות</button>
-        </div>
-      </div>
-    </section>
-
     <section class="section" id="clients">
       <div class="wrap reveal">
         <h2 class="ruled">חברות ומעסיקים מובילים שעבדתי איתם</h2>
@@ -99,13 +110,17 @@
       <div class="contact-content reveal">
         <h2>בואו ניצור משהו יחד.</h2>
         <a class="btn btn-contact js-whatsapp" href="https://wa.me/972506830523" target="_blank" rel="noopener">
-          <span class="wa-bubble" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" /></svg></span>
+          <span class="wa-bubble" aria-hidden="true"><svg viewBox="0 0 24 24"><path id="wa-glyph" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" /></svg></span>
           <span>לשליחת הודעה לחץ כאן</span>
           <span class="visually-hidden">(נפתח בוואטסאפ)</span>
         </a>
       </div>
     </section>
   </main>
+
+  <a class="wa-float js-whatsapp" href="https://wa.me/972506830523" target="_blank" rel="noopener" aria-label="שליחת הודעה בוואטסאפ">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa-glyph" /></svg>
+  </a>
 
   <dialog class="lightbox" id="lightbox" aria-label="שואוריל">
     <button class="lightbox-close" type="button" aria-label="סגירה">×</button>
