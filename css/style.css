@@ -39,7 +39,7 @@ h2 { color: var(--accent); font-size: clamp(1.8rem, 3.6vw, 2.8rem); }
 
 /* ---------- top contact button ---------- */
 .top-contact {
-  position: absolute; top: 14px; inset-inline-end: var(--gutter); z-index: 20;
+  position: fixed; top: 14px; inset-inline-end: var(--gutter); z-index: 20;
   display: grid; place-items: center; min-height: 44px; padding-inline: 22px;
   border: 1px solid var(--line); border-radius: 99px; background: rgba(14, 14, 16, .85); backdrop-filter: blur(8px);
   transition: background-color .25s, color .25s;
@@ -101,6 +101,11 @@ h2 { color: var(--accent); font-size: clamp(1.8rem, 3.6vw, 2.8rem); }
 .specialties { display: flex; flex-wrap: wrap; justify-content: center; row-gap: 6px; margin-block: 26px 0; font-size: 1.15rem; }
 .specialties li { padding-inline: 18px; }
 .specialties li + li { border-inline-start: 1px solid var(--accent); }
+/* the years of experience, large between two copper lines */
+.experience { display: flex; align-items: center; justify-content: center; gap: 16px; margin-top: 30px; }
+.experience::before, .experience::after { content: ""; width: clamp(20px, 8vw, 90px); height: 1px; background: var(--accent); opacity: .6; }
+.experience strong { margin: 0; font: 600 clamp(3.4rem, 7vw, 5rem)/1 Heebo, sans-serif; }
+.experience span { max-width: 7em; text-align: start; font-size: clamp(1.1rem, 2vw, 1.4rem); line-height: 1.25; }
 .showreel-btn { display: inline-flex; align-items: center; gap: 16px; margin-top: 40px; min-height: 64px; font-size: 1.12rem; }
 .play-circle, .play-big {
   position: relative; display: block; flex: none; border-radius: 50%;

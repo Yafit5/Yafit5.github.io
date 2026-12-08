@@ -180,5 +180,9 @@
       "full": "public/assets/ai/10/video.mp4",
       "portrait": false
     }
-  ]
+  ],
+  "experience": {
+    "number": "10+",
+    "label": "שנות ניסיון בתחום"
+  }
 }

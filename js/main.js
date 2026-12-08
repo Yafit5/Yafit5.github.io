@@ -222,8 +222,17 @@ function renderBrand({ logo, name } = {}) {
   else if (name) slot.replaceChildren(el('p', {}, name));
 }
 
+function renderExperience({ number, label } = {}) {
+  if (!number) return;
+  const slot = $('#experience');
+  // "ltr" keeps the plus sign after the number inside the Hebrew page
+  slot.replaceChildren(el('strong', { class: 'shine shine-copper', dir: 'ltr' }, number), el('span', {}, label));
+  slot.hidden = false;
+}
+
 function renderSite(site) {
   renderBrand(site.brand);
+  renderExperience(site.experience);
   $('#about-text').replaceChildren(...site.about.map((paragraph) => el('p', {}, paragraph)));
   if (site.portrait) {
     $('#about-visual').removeAttribute('aria-hidden');
