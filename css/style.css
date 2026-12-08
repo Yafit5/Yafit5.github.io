@@ -71,8 +71,8 @@ h2 { color: var(--accent); font-size: clamp(1.8rem, 3.6vw, 2.8rem); }
 .arc path.spark { opacity: 1; stroke: #fff1e2; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 8 100; stroke-dashoffset: 9; animation: travel 6s ease-in-out infinite; }
 .arc-hero-low path.spark { animation-delay: 3s; }
 @keyframes travel { 55%, 100% { stroke-dashoffset: -101; } }
-.hero-content { width: min(1200px, 100% - 2 * var(--gutter)); margin-inline: auto; padding-block: 96px 80px; text-align: center; }
-.brand { display: flex; justify-content: center; margin-bottom: 30px; }
+.hero-content { width: min(1200px, 100% - 2 * var(--gutter)); margin-inline: auto; padding-block: 66px 74px; text-align: center; }
+.brand { display: flex; justify-content: center; margin-bottom: 20px; }
 .brand-mark { position: relative; display: block; }
 .brand-mark::after {
   content: ""; position: absolute; inset: 0; pointer-events: none;
@@ -101,11 +101,10 @@ h2 { color: var(--accent); font-size: clamp(1.8rem, 3.6vw, 2.8rem); }
 .specialties { display: flex; flex-wrap: wrap; justify-content: center; row-gap: 6px; margin-block: 26px 0; font-size: 1.15rem; }
 .specialties li { padding-inline: 18px; }
 .specialties li + li { border-inline-start: 1px solid var(--accent); }
-/* the years of experience, large between two copper lines */
-.experience { display: flex; align-items: center; justify-content: center; gap: 16px; margin-top: 30px; }
-.experience::before, .experience::after { content: ""; width: clamp(20px, 8vw, 90px); height: 1px; background: var(--accent); opacity: .6; }
-.experience strong { margin: 0; font: 600 clamp(3.4rem, 7vw, 5rem)/1 Heebo, sans-serif; }
-.experience span { max-width: 7em; text-align: start; font-size: clamp(1.1rem, 2vw, 1.4rem); line-height: 1.25; }
+/* the years of experience: a large number with the words under it */
+.experience { display: flex; flex-direction: column; align-items: center; margin-top: 24px; }
+.experience strong { margin: 0; font: 600 clamp(5.5rem, 12vw, 8.5rem)/1 Heebo, sans-serif; }
+.experience span { font-size: clamp(1.25rem, 2.4vw, 1.7rem); line-height: 1.2; }
 .showreel-btn { display: inline-flex; align-items: center; gap: 16px; margin-top: 40px; min-height: 64px; font-size: 1.12rem; }
 .play-circle, .play-big {
   position: relative; display: block; flex: none; border-radius: 50%;
@@ -203,13 +202,15 @@ h2 { color: var(--accent); font-size: clamp(1.8rem, 3.6vw, 2.8rem); }
 .btn:hover { background: var(--accent); color: #1a120d; }
 
 /* ---------- clients ---------- */
-/* endless slider, moving right to left; pauses on hover */
-.marquee { overflow: hidden; mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent); }
+/* endless slider, moving right to left */
+.marquee { position: relative; overflow: hidden; }
+.marquee::before, .marquee::after { content: ""; position: absolute; z-index: 1; top: 0; bottom: 0; width: 8%; pointer-events: none; }
+.marquee::before { left: 0; background: linear-gradient(to right, var(--bg), transparent); }
+.marquee::after { right: 0; background: linear-gradient(to left, var(--bg), transparent); }
 .clients { display: flex; width: max-content; animation: slide 40s linear infinite; }
-.marquee:hover .clients { animation-play-state: paused; }
-@keyframes slide { to { transform: translateX(-50%); } }
+@keyframes slide { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(-50%, 0, 0); } }
 .clients li { display: grid; place-items: center; flex: none; width: 150px; min-height: 60px; padding-inline: 16px; border-right: 1px solid var(--line); }
-.clients img { max-height: 48px; max-width: 96px; width: auto; height: auto; filter: grayscale(1); opacity: .6; transition: opacity .3s; }
+.clients img { max-height: 48px; max-width: 96px; width: auto; height: auto; opacity: .6; transition: opacity .3s; }
 .clients img:hover { opacity: .9; }
 
 /* ---------- contact ---------- */
@@ -266,11 +267,27 @@ body:has(.lightbox[open]) { overflow: hidden; }
   .specialties li { white-space: nowrap; padding-inline: clamp(7px, 2.4vw, 14px); }
 }
 
+/* short screens: everything on the opening still fits without scrolling */
+@media (max-height: 820px) and (min-width: 721px) {
+  .brand img { width: clamp(150px, 29vh, 250px); }
+  .hero h1 { font-size: clamp(2.6rem, min(7.6vw, 11vh), 6.2rem); }
+  .experience strong { font-size: clamp(4rem, 15vh, 8.5rem); }
+  .specialties { margin-top: 18px; }
+  .experience { margin-top: 14px; }
+}
+@media (max-height: 640px) and (max-width: 720px) {
+  .brand img { width: 140px; }
+  .hero h1 { font-size: 2.4rem; }
+  .specialties { margin-top: 16px; }
+  .experience { margin-top: 14px; }
+  .experience strong { font-size: 4.4rem; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .js .reveal { opacity: 1; transform: none; }
-  .marquee { mask-image: none; }
+  .marquee::before, .marquee::after { display: none; }
   .clients { width: auto; flex-wrap: wrap; justify-content: center; row-gap: 20px; }
   .clients .copy { display: none; }
 }
