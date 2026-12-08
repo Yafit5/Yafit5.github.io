@@ -212,7 +212,12 @@ function startHero(site) {
 function renderBrand({ logo, name } = {}) {
   const slot = $('#brand');
   // the name is written out only when there is no logo image
-  if (logo) slot.replaceChildren(el('img', { src: logo, alt: name || 'לוגו' }));
+  if (logo) {
+    const mark = el('span', { class: 'brand-mark' }, el('img', { src: logo, alt: name || 'לוגו' }));
+    // the light that sweeps over the logo is masked by the logo itself
+    mark.style.setProperty('--logo', `url("${new URL(logo, document.baseURI).href}")`);
+    slot.replaceChildren(mark);
+  }
   else if (name) slot.replaceChildren(el('p', {}, name));
 }
 
